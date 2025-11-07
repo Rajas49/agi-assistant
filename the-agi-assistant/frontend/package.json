@@ -1,0 +1,36 @@
+{
+  "name": "the-agi-assistant-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm:serve\" \"npm:electron\"",
+    "serve": "vite",
+    "electron": "wait-on tcp:5173 && electron .",
+    "build": "vite build",
+    "preview": "vite preview",
+    "package": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.1",
+    "electron": "^29.0.0",
+    "electron-builder": "^24.13.3",
+    "vite": "^5.0.10",
+    "wait-on": "^7.0.1"
+  },
+  "build": {
+    "appId": "com.local.agiassistant",
+    "productName": "The AGI Assistant",
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": ["dist/**/*", "electron/**/*"]
+  }
+}
