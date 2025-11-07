@@ -1,0 +1,17 @@
+requests
+mss
+opencv-python
+numpy
+Pillow
+pytesseract
+sounddevice
+vosk
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+sqlalchemy
+pandas
+pyautogui
+watchdog
+ollama
